@@ -1,9 +1,9 @@
 module github.com/Clarilab/eh-rabbitmq/v2
 
-go 1.27.1
+go 1.27.3
 
 require (
-	github.com/Clarilab/clarimq/v2 v2.3.0
+	github.com/Clarilab/clarimq/v2 v2.4.0
 	github.com/Clarilab/eventhorizon v1.6.1
 	github.com/Clarilab/tracygo/v2 v2.6.0
 	github.com/google/uuid v1.6.0
